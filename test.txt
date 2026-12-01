@@ -1,1 +1,6 @@
+<<<<<<< HEAD
 conflicts
+=======
+dhvdshcdsjcjdv
+>>>>>>> c48442ba0a37126ffae4a27ebf83a4df101bf62e
+c48442ba0a37126ffae4a27ebf83a4df101bf62e
