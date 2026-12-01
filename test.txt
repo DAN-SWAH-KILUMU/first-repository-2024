@@ -1,1 +1,10 @@
-conflict 2
+<<<<<<< HEAD
+conflict 1
+=======
+<<<<<<< HEAD
+conflicts
+=======
+dhvdshcdsjcjdv
+>>>>>>> c48442ba0a37126ffae4a27ebf83a4df101bf62e
+c48442ba0a37126ffae4a27ebf83a4df101bf62e
+>>>>>>> 6eacc31ca2ce583a1bf2885fdf5f38ef2ec47a98
